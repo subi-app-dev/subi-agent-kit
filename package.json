@@ -1,0 +1,39 @@
+{
+  "name": "@subi-app/cli",
+  "version": "0.1.0",
+  "description": "Read-only command line for the Subi subscriptions public API, plus setup for Subi's MCP server in Claude Code, Cursor and Codex.",
+  "type": "module",
+  "bin": {
+    "subi": "bin/subi.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:contract": "node --test contract/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "subi",
+    "shopify",
+    "subscriptions",
+    "mcp",
+    "ai-agent",
+    "claude-code",
+    "cursor",
+    "codex",
+    "cli"
+  ],
+  "homepage": "https://subi.co/developers/build-with-ai",
+  "author": "Subi (https://subi.co)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/subi-app-dev/subi-agent-kit.git"
+  }
+}

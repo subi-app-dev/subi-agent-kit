@@ -1,0 +1,7 @@
+import { readFileSync } from 'node:fs';
+
+const manifest = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+
+export const PACKAGE_NAME = manifest.name;
+export const VERSION = manifest.version;
+export const USER_AGENT = `subi-cli/${VERSION} (node/${process.versions.node})`;

@@ -1,0 +1,16 @@
+{
+  "name": "subi",
+  "description": "Subi's plugins for Claude Code: the Subi MCP server and a skill for running a Shopify subscription store.",
+  "owner": {
+    "name": "Subi",
+    "url": "https://subi.co"
+  },
+  "plugins": [
+    {
+      "name": "subi",
+      "source": "./plugins/subi",
+      "description": "Connects Claude Code to Subi's MCP server and teaches it which Subi tool answers a merchant's question.",
+      "category": "productivity"
+    }
+  ]
+}
