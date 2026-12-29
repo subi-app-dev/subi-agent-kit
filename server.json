@@ -3,7 +3,7 @@
   "name": "co.subi/subi",
   "title": "Subi",
   "description": "Subi subscriptions for Shopify: read and manage a store's subscriptions, plans and analytics.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://subi.co/developers/build-with-ai",
   "remotes": [
     {
