@@ -1,13 +1,13 @@
 {
   "name": "subi",
   "displayName": "Subi",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Subi subscriptions for Shopify in Claude Code: the Subi MCP server and a skill mapping merchant jobs to its tools.",
   "author": {
     "name": "Subi",
     "url": "https://subi.co"
   },
-  "homepage": "https://subi.co/developers/build-with-ai",
+  "homepage": "https://subi.co/mcp",
   "license": "MIT",
   "keywords": ["subi", "shopify", "subscriptions", "mcp"]
 }
